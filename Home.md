@@ -10,5 +10,5 @@ Welcome to the [AutoHotkey Editor](ahk.zvecr.com) wiki!
 screencap.gif
 
 ## In-depth Guides
-[Rules](../Rules)
-[Actions](../Actions)
+* [Rules](../Rules)
+* [Actions](../Actions)
