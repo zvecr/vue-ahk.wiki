@@ -6,6 +6,10 @@ Welcome to the [AutoHotkey Editor](ahk.zvecr.com) wiki!
 
 >Blockly is a library from Google for building beginner-friendly block-based programming languages.
 
+## Why **_AutoHotkey Editor_**
+AutoHotkey has a powerful scripting language, however the initial jump can be daunting. Users are required to learn a new domain specific language, when they may not have a programming background.
+**_AutoHotkey Editor_** gives you a simple scratch like editor so that anyone and everyone can create powerful macros to automate any desktop task.
+
 ## Getting Started
 screencap.gif
 
