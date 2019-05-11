@@ -1,4 +1,4 @@
-Welcome to the [AutoHotkey Editor](ahk.zvecr.com) wiki!
+Welcome to the [AutoHotkey Editor](http://ahk.zvecr.com) wiki!
 
 **_AutoHotkey Editor_** is a drag-and-Drop Blockly based editor for creating simple AutoHotkey scripts.
 
@@ -11,7 +11,11 @@ AutoHotkey has a powerful scripting language, however the initial jump can be da
 **_AutoHotkey Editor_** gives you a simple scratch like editor so that anyone and everyone can create powerful macros to automate any desktop task.
 
 ## Getting Started
-screencap.gif
+![screencast](https://raw.githubusercontent.com/zvecr/vue-ahk/master/public/screencast.gif)
+
+1. Add some rules
+2. Add some actions
+3. Download `.ahk` script
 
 ## In-depth Guides
 * [Rules](../Rules)
